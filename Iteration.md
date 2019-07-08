@@ -1,6 +1,6 @@
 # Iteration
 
-## 1. Iteration Golas
+## 1. Iteration Goals
 ## 2. Team Roles
 ## 3. Task Management
 ### 3.1 Issues
