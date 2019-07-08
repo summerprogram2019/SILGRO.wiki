@@ -1,1 +1,1 @@
-© 2019 S1LGR0 SHARE
+© 2019 S1LGR0 - s1lgr0_share@silgro.net
