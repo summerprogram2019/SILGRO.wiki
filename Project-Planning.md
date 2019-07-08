@@ -7,14 +7,15 @@ The Gumtree platform started as Australia’s local marketplace in 2000. It is n
 
 ### Profit Model
 Profits are made from selling online advertisements for third party companies. Gumtree also offers premium services for an additional fee. 
+
 ### Newest Products/ Services
 Gumtree now offers automotive advertisements in partnership with Ebay. The categories have been broadened to include employment and property listings. 
 
 ### Shortcomings
-•	The inevitable scam – Gumtree overcomes this by implementing 24/7 customer support 
-•	Limited liability for monitoring unauthorized or unlawful content on the service or use by users
-•	Gumtree excludes any liability to you for any loss or damage suffered by you as a result of Gumtree failing to comply with an applicable statutory guarantee under the Australian Consumer Law if you’re suffering such loss or damage was not reasonably foreseeable and was not directly caused by Gumtree
-•	Risk of personal loss
+* The inevitable scam – Gumtree overcomes this by implementing 24/7 customer support
+* Limited liability for monitoring unauthorized or unlawful content on the service or use by users
+* Gumtree excludes any liability to you for any loss or damage suffered by you as a result of Gumtree failing to comply with an applicable statutory guarantee under the Australian Consumer Law if you’re suffering such loss or damage was not reasonably foreseeable and was not directly caused by Gumtree
+* Risk of personal loss
 
 ## 3.1.2 OFO Industry Analysis
 OFO capitalises on Artificial Intelligence and Big Data technologies to provide China’s leading bicycle sharing platform 
@@ -30,10 +31,10 @@ Fee of 1RMB per hour is also charged for usage.
 Improvements made by OFO is the reduction of rental costs and improving to have widespread of location all over china. 
 
 ### Shortcomings
-•	Rentals may not be refundable
-•	There is risk of bicycle accidents
-•	The company may make losses on damaged bicycles
-•	Social problems have also emerged with users not parking bicycles properly
+* Rentals may not be refundable
+* There is risk of bicycle accidents
+* The company may make losses on damaged bicycles
+* Social problems have also emerged with users not parking bicycles properly
 
 ### Improvements
 We suggest improvements to counteract the shortcomings. For example, the application can implement a verification system where the user can take responsibility for damage. A service team can be hired to ensure better management of the bikes. Cameras may also be installed to ensure security and safety, providing evidence for unfavourable situations.
@@ -48,32 +49,32 @@ An innovative product by UBER, still in development, is AI controlled cars. UBER
 Discount codes and promotions for new users are introduced to attract new riders. 
 
 ### Shortcomings
-•	Drunk and disorderly passengers causing damage to cars or intimidating drivers
-•	Application network failure/ server failure 
+* Drunk and disorderly passengers causing damage to cars or intimidating drivers
+* Application network failure/ server failure 
 
 ### Improvements
 Some improvements to overcome the shortcomings can be introduced. For example, having mic or camera installed for all users to provide a safe journey. Offline access e.g. offline location sent or sent at most recent location can be implemented to prepare for network/server failure. 
 
 ## 3.1.4 Similarities
-•	All some form of Sharing Economies
-•	Communication to and from users
-•	Lack of control of users
-•	Rely on mutual trust from all parties
-•	Partial revenue received from advertisement
-•	Requires internet and smartphone for use
+* All some form of Sharing Economies
+* Communication to and from users
+* Lack of control of users
+* Rely on mutual trust from all parties
+* Partial revenue received from advertisement
+* Requires internet and smartphone for use
 
 ## 3.1.5 Differences
-•	Gumtree and Uber are just platforms connecting people, whereas OFO utilises company property
-•	OFO and Uber offers one type of service/product (transportation) whereas Gumtree has many products and services
+* Gumtree and Uber are just platforms connecting people, whereas OFO utilises company property
+* OFO and Uber offers one type of service/product (transportation) whereas Gumtree has many products and services
 
 
 # 3.2 COMPETITIVE ANALYSIS
 This platform is an innovative new application based on a sharing economy. There are listings of current sharing economies such as OFO and Lime Scooters, such examples are covered in the industry analysis, where the platform owns the items and users borrow. S1LGR0 SHARE, on the other hand, uses a sharing platform where users can borrow and lend from other users. 
 Competition -no competition
-Advantages
+### Advantages
 - no other platform like ours
 - 
-Disadvantages
+### Disadvantages
 -	No previous platforms introduced as such 
 -	May be a challenge
 
