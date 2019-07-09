@@ -1,1 +1,1 @@
-© 2019 S1LGR0 - s1lgr0_share@silgro.net
+© 2019 S1LGR0 - share@silgro.net or company@silgro.net
