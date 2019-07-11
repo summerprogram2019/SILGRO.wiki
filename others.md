@@ -21,3 +21,20 @@ xie xie
 
 ### Search
 * I'm on a hunt for ...
+
+
+
+
+Reflection
+We were responsible for the documentation aspect of the project. To date we have finished
+     1 Iteration 
+     2 Team
+     3 Project Planning
+     4 Software Design Spec
+     5 Software Requirements Spec
+     6 Project Overview
+     7 Technical Documentation
+     8 User Manual
+
+We are still yet to proofread again and refine.
+Some difficulties were: planning of the document itself. Some headings were repetitive.
