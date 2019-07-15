@@ -38,3 +38,8 @@ We were responsible for the documentation aspect of the project. To date we have
 
 We are still yet to proofread again and refine.
 Some difficulties were: planning of the document itself. Some headings were repetitive.
+
+
+
+Some difficulties the platform may face: 
+Too many items on the platform and in comparison to the number of borrowers. May lead to lenders not checking their messaging platforms regularly. 
